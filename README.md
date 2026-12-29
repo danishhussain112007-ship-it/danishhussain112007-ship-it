@@ -68,5 +68,12 @@ danishshaikh11)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=sqlite&logoColor=white)
 
 
+
+## Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](www.linkedin.com/in/
+danishshaikh11)
+- GitHub: [My GitHub Profile](https://github.com/danishhussain112007-ship-it)
+
 **Thank you for visiting my profile!** 😊
 
