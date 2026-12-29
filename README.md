@@ -22,10 +22,25 @@ I'm passionate about Artificial Intelligence, Machine Learning, and Data Analyti
 - PostgreSQL
 - Data Analysis
 
-### 🚀 My Projects
-- Student Performance Analysis
-- Sales Data Analysis
-- Customer Churn SQL Project
+
+## 🚀 My Projects
+
+### 1. Student Performance Analysis
+Python | Pandas | NumPy | Matplotlib
+
+[View Project](https://github.com/danishhussain112007-ship-it/Student-Performance-Analysis)
+
+### 2. Sales Data Analysis
+Python | Pandas | NumPy | Matplotlib
+
+[View Project](https://github.com/danishhussain112007-ship-it/Sales-Data-Analysis)
+
+### 3. Customer Churn SQL Project
+SQL | PostgreSQL | Data Analysis
+
+[View Project](https://github.com/danishhussain112007-ship-it/Customer-Churn-SQL-Project)
+
+
 
 ### 🎯 Career Interests
 - Machine Learning Engineer
