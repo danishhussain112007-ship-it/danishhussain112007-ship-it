@@ -32,7 +32,12 @@ I'm passionate about Artificial Intelligence, Machine Learning, and Data Analyti
 - Data Analyst
 
 ### 📫 Let's Connect
-- LinkedIn: Add your LinkedIn profile link here.
+- LinkedIn:[Danish Hussain] (www.linkedin.com/in/
+danishshaikh11)
+
+
+
+
 
 - 
 ### 🛠️ Languages and Tools
