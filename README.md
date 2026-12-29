@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Danish Hussain Shaikh
 
-<!--
-**danishhussain112007-ship-it/danishhussain112007-ship-it** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🎓 B.Sc. AIML Student | Aspiring Machine Learning Engineer & Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about Artificial Intelligence, Machine Learning, and Data Analytics.
+
+### 👨‍💻 About Me
+- 🎓 Currently pursuing B.Sc. in Artificial Intelligence and Machine Learning.
+- 🐍 Learning Python programming.
+- 📊 Exploring Data Analysis with NumPy and Pandas.
+- 🗄️ Learning SQL and PostgreSQL.
+- 🤖 Interested in Machine Learning and Artificial Intelligence.
+- 🌱 Always excited to learn new technologies.
+
+### 🛠️ Technical Skills
+- Python
+- NumPy
+- Pandas
+- SQL
+- PostgreSQL
+- Data Analysis
+
+### 🚀 My Projects
+- Student Performance Analysis
+- Sales Data Analysis
+- Customer Churn SQL Project
+
+### 🎯 Career Interests
+- Machine Learning Engineer
+- Data Analyst
+
+### 📫 Let's Connect
+- LinkedIn: Add your LinkedIn profile link here.
+
+**Thank you for visiting my profile!** 😊
